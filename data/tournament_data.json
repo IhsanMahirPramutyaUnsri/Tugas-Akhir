@@ -1,0 +1,76 @@
+{
+    "tournament_name": "CHESS TOURNAMENT 2025",
+    "last_updated": "2025-12-05T21:08:29.886083",
+    "total_players": 3,
+    "total_matches": 2,
+    "players": [
+        {
+            "name": "ihsan",
+            "rating": 2092.5674237807916,
+            "points": 0.0,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "match_history": [
+                {
+                    "opponent": "CM pramutya",
+                    "result": "loss",
+                    "color": "black"
+                }
+            ]
+        },
+        {
+            "name": "mahir",
+            "rating": 1824.3119016527346,
+            "points": 1.0,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "match_history": [
+                {
+                    "opponent": "GM tyan",
+                    "result": "win",
+                    "color": "black"
+                }
+            ]
+        },
+        {
+            "name": "tyan",
+            "rating": 1976.5349537013067,
+            "points": 0.0,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "match_history": [
+                {
+                    "opponent": "mahir",
+                    "result": "loss",
+                    "color": "white"
+                }
+            ],
+            "title": "GM",
+            "is_titled": true
+        }
+    ],
+    "matches": [
+        {
+            "white_player": "CM pramutya",
+            "black_player": "ihsan",
+            "result": "white_win",
+            "timestamp": "2025-12-05T21:06:36.801300",
+            "round_number": 1
+        },
+        {
+            "white_player": "GM tyan",
+            "black_player": "mahir",
+            "result": "black_win",
+            "timestamp": "2025-12-05T21:07:19.703217",
+            "round_number": 2
+        }
+    ],
+    "metadata": {
+        "name": "CHESS TOURNAMENT 2025",
+        "current_round": 3,
+        "saved_at": "2025-12-05 21:08:29"
+    }
+}

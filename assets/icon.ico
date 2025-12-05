@@ -1,0 +1,11 @@
+# Di gui/main_window.py, method setup_window()
+
+def setup_window(self):
+    self.root.title("♟️ Chess Tournament Manager")
+    self.root.geometry("1600x900")
+    
+    # Set icon window 👇
+    try:
+        self.root.iconbitmap('assets/icon.ico')  # Windows
+    except:
+        pass  # Kalau file tidak ada, skip
